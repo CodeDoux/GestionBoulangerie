@@ -22,7 +22,11 @@ class PromotionRequest extends FormRequest
     public function rules(): array
     {
         return [
-            //
+            'nom' => 'required|string|max:100',
+            'description' => 'required|string|max:500',
+            'reduction' => 'required|decimal:2',
+            'dateDebut' => 'required|date',
+            'dateFin' => 'required|date'
         ];
     }
 }

@@ -22,7 +22,13 @@ class PaiementRequest extends FormRequest
     public function rules(): array
     {
         return [
-            //
+            'commande_id' => 'required|integer',
+            'statut' => 'required|string',
+            'mode_paiement' => 'required|string',
+            'stock' => 'required|integer',
+            'montant_payé' => 'required|decimal:2',
+            'date_paiement' => 'required|date'
+            
         ];
     }
 }

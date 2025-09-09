@@ -3,15 +3,21 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\services\ChatServices;
 
 class ChatController extends Controller
 {
+    protected $chatService;
     /**
      * Display a listing of the resource.
      */
+    public function __construct()
+    {
+        
+    }
     public function index()
     {
-        //
+        
     }
 
     /**
